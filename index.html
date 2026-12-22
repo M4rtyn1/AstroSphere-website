@@ -269,8 +269,10 @@ a.store:focus-visible{outline:2px solid #55e8df;outline-offset:4px}
 
 .advert{padding-block:72px 8px;text-align:center}
 .advert .label{margin-bottom:22px}
-.vidframe{position:relative;width:min(880px,100%);margin-inline:auto;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;border:1px solid rgba(139,92,246,.45);box-shadow:0 0 0 6px rgba(20,20,23,.9),0 0 0 7px rgba(85,232,223,.25),0 40px 90px -30px rgba(139,92,246,.6),0 0 120px -40px rgba(85,232,223,.55)}
-.vidframe video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+.vidframe{position:relative;width:min(1040px,100%);margin-inline:auto;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;border:1px solid rgba(139,92,246,.45);box-shadow:0 0 0 6px rgba(20,20,23,.9),0 0 0 7px rgba(85,232,223,.25),0 40px 90px -30px rgba(139,92,246,.6),0 0 120px -40px rgba(85,232,223,.55)}
+.vidframe video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+.vidframe video:fullscreen{object-fit:contain}
+.vidframe video:-webkit-full-screen{object-fit:contain}
 .vidplay{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;justify-content:center;padding:0 0 18px;border:0;margin:0;background:transparent;cursor:pointer;color:var(--ink);font:500 15px var(--sans)}
 .vidplay span{display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 12px;border-radius:999px;background:rgba(5,5,7,.72);border:1.5px solid var(--teal);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .vidplay svg{width:26px;height:26px;flex:none}
@@ -719,7 +721,7 @@ a.store:focus-visible{outline:2px solid #55e8df;outline-offset:4px}
 <section class="advert" id="advert">
   <div class="wrap">
     <div class="label">See it in action</div>
-    <div class="vidframe"><video id="advert-video" src="img/astrosphere-advert-1nov.mp4" poster="img/advert-poster-1nov.jpg" muted playsinline loop preload="none" aria-label="AstroSphere app demo: the 16 astronomy tools, Sky Forecast, Milky Way, Sky Events, the Sun and rocket launches"></video><button type="button" class="vidplay" id="advert-play" aria-label="Play the advert full screen with sound"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#075651" stroke="#55e8df" stroke-width="1.5"/><path d="M10 8.2v7.6l6-3.8z" fill="#fff"/></svg>Watch full screen with sound</span></button></div>
+    <div class="vidframe"><video id="advert-video" src="img/astrosphere-promo-22dec.mp4" poster="img/promo-poster-22dec.jpg" muted playsinline loop preload="none" aria-label="AstroSphere promo video: free rocket Launches and the 16 astronomy tools in AstroSphere Tools"></video><button type="button" class="vidplay" id="advert-play" aria-label="Play the advert full screen with sound"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#075651" stroke="#55e8df" stroke-width="1.5"/><path d="M10 8.2v7.6l6-3.8z" fill="#fff"/></svg>Watch full screen with sound</span></button></div>
   </div>
 </section>
 
